@@ -1,0 +1,207 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Header */
+.header {
+  background: #333;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 22px;
+}
+
+/* Product Cards Layout */
+.products-section {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+/* Individual Product Card */
+.product-card {
+  background: white;
+  width: 260px;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+  position: relative;
+  transition: all 0.3s ease;
+  animation: refresh 2s ease;
+}
+@keyframes refresh {
+    0% {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+  }
+ 
+
+.product-card:hover{
+    transform: translateY(-8px);
+    transform: scale(1.1);
+
+}
+.product-card img {
+  width: 80px;
+  margin-bottom: 12px;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%,100% {
+    transform: translateY(0);
+    }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.product-card h3 {
+  font-size: 20px;
+  margin: 10px 0 6px;
+  font-weight: 600;
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.price {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  color: #4f46e5;
+  margin-bottom: 18px;
+}
+
+/* Badge Styles */
+.badge{
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  animation: float 2s ease-in-out infinite;
+
+}
+@keyframes float {
+    0%,100% {
+      transform: scale(1);
+    
+    }
+    50% {
+      transform: scale(1.1);
+    }
+  }
+
+.new {
+  background-color: #ff4d4d;
+}
+
+.popular {
+  background-color: #ff4d4d;
+}
+
+.sale {
+  background-color: #ff4d4d;
+}
+.off {
+  background-color: #ff4d4d;
+}
+
+/* Button */
+.learn-btn {
+  background: #6371ff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.learn-btn:hover {
+  background: #4f5fff;
+  transform: scale(1.2);
+}
+.learn-btn:active{
+  transform: scale(1);
+}
+
+/* Comparison Box */
+.compare-section {
+  background: white;
+  width: 85%;
+  max-width: 1100px;
+  margin: 0 auto 50px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+}
+
+.compare-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+/* Comparison Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+thead tr {
+  background-color: #5967e5;
+  color: white;
+}
+
+thead th {
+  padding: 14px;
+  font-weight: 600;
+}
+tbody tr{
+    transition: all 0.3s ease;
+}
+tbody tr:hover{
+    transform: scale(1.05);
+    background-color: rgba(147, 138, 138, 0.12);
+}
+
+tbody td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 40px;
+}
